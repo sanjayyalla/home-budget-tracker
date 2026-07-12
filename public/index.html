@@ -1,0 +1,197 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Budget Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>House Budget Tracker</h1>
+    <form id="expense-form">
+        <label for="expense-name">Expense Name:</label>
+        <input type="text" id="expense-name" required>
+
+        <label for="expense-amount">Amount:</label>
+        <input type="number" id="expense-amount" required>
+
+        <button type="button" id="add-expense-btn">Add Expense</button>
+    </form>
+
+    <script src="https://www.gstatic.com/firebasejs/9.1.3/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.1.3/firebase-firestore-compat.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html> -->
+<!-- //For date data -->
+ <!-- final -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Construction Expenses Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>House Construction Expenses Tracker</h1>
+
+    <form id="expense-form">
+        <label for="expense-name">Expense Name:</label>
+        <input type="text" id="expense-name" required>
+
+        <label for="expense-amount">Amount:</label>
+        <input type="number" id="expense-amount" required>
+
+        <button type="button" id="add-expense-btn">Add Expense</button>
+    </form>
+
+    <form id="date-form">
+        <label for="date-select">Select Date:</label>
+        <input type="date" id="date-select" required>
+        <button type="button" id="check-expense-btn">Check Expenses</button>
+    </form>
+
+    <p id="expense-output"></p>
+    <script type="module" src="https://www.gstatic.com/firebasejs/9.1.3/firebase-app.js"></script>
+    <script type="module" src="https://www.gstatic.com/firebasejs/9.1.3/firebase-firestore.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
+ -->
+<!-- After adding some features(Clearing fields, showing which is to be must filles) -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Construction Expenses Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>House Construction Expenses Tracker</h1>
+
+    <form id="expense-form">
+        <label for="expense-name">Expense Name:</label>
+        <div class="input-container">
+            <input type="text" id="expense-name" placeholder="Enter expense name" required>
+            <button type="button" id="mic-btn"><img src="microphone-icon.png" alt="Microphone Icon"></button>
+        </div>
+
+        <label for="expense-amount">Amount:</label>
+        <input type="number" id="expense-amount" placeholder="Enter amount" required>
+
+        <button type="button" id="add-expense-btn">Add Expense</button>
+    </form>
+
+    <form id="date-form">
+        <label for="date-select">Select Date:</label>
+        <input type="date" id="date-select" required>
+        <button type="button" id="check-expense-btn">Check Expenses</button>
+    </form>
+
+    <p id="expense-output"></p>
+
+    <script type="module" src="https://www.gstatic.com/firebasejs/9.1.3/firebase-app.js"></script>
+    <script type="module" src="https://www.gstatic.com/firebasejs/9.1.3/firebase-firestore.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html> -->
+
+<!-- table updated code -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Construction Expenses Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>House Construction Expenses Tracker</h1>
+
+    <form id="expense-form">
+        <label for="expense-name">Expense Name:</label>
+        <div class="input-container">
+            <input type="text" id="expense-name" placeholder="Enter expense name" required>
+            <button type="button" id="mic-btn"><img src="microphone-icon.png" alt="Microphone Icon"></button>
+        </div>
+
+        <label for="expense-amount">Amount (₹):</label>
+        <input type="number" id="expense-amount" placeholder="Enter amount" required>
+
+        <button type="button" id="add-expense-btn">Add Expense</button>
+    </form>
+
+    <form id="date-form">
+        <label for="date-select">Select Date:</label>
+        <input type="date" id="date-select" required>
+        <button type="button" id="check-expense-btn">Check Expenses</button>
+    </form>
+
+    <p id="expense-output"></p>
+    <div id="expense-table"></div>
+
+    <script type="module" src="https://www.gstatic.com/firebasejs/9.1.3/firebase-app.js"></script>
+    <script type="module" src="https://www.gstatic.com/firebasejs/9.1.3/firebase-firestore.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html> -->
+
+
+<!-- after adding authentication -->
+<!-- Almost final -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Construction Expenses Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="login-section">
+        <h2>Login</h2>
+        <form id="login-form">
+            <label for="username">Username:</label>
+            <input type="text" id="username" required>
+            <label for="password">Password:</label>
+            <input type="password" id="password" required>
+            <button type="button" id="login-btn">Login</button>
+            <p id="login-error" style="color:red; display:none;">Invalid username or password</p>
+        </form>
+    </div>
+
+    <div id="main-content" style="display:none;">
+        <h1>House Construction Expenses Tracker</h1>
+
+        <form id="expense-form">
+            <label for="expense-name">Expense Name:</label>
+            <div class="input-container">
+                <input type="text" id="expense-name" placeholder="Enter expense name" required>
+                <button type="button" id="mic-btn"><img src="microphone-icon.png" alt="Microphone Icon"></button>
+            </div>
+
+            <label for="expense-amount">Amount (₹):</label>
+            <input type="number" id="expense-amount" placeholder="Enter amount" required>
+
+            <button type="button" id="add-expense-btn">Add Expense</button>
+        </form>
+
+        <form id="date-form">
+            <label for="date-select">Select Date:</label>
+            <input type="date" id="date-select" required>
+            <button type="button" id="check-expense-btn">Check Expenses</button>
+        </form>
+
+        <p id="expense-output"></p>
+        <div id="expense-table"></div>
+    </div>
+
+    <script type="module" src="https://www.gstatic.com/firebasejs/9.1.3/firebase-app.js"></script>
+    <script type="module" src="https://www.gstatic.com/firebasejs/9.1.3/firebase-firestore.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
